@@ -1,19 +1,19 @@
-# 📚 API RESTful da Biblioteca
+📚 API RESTful da Biblioteca
 
-Este projeto é uma aplicação **API RESTful** desenvolvida em **Node.js, Express, Sequelize e SQLite**, com o objetivo de gerenciar os livros de uma biblioteca.  
-A API implementa operações **CRUD (Create, Read, Update, Delete)**, organização em camadas e boas práticas de desenvolvimento.
+Este projeto é uma aplicação API RESTful desenvolvida em Node.js, Express, Sequelize e SQLite, com o objetivo de gerenciar os livros de uma biblioteca.  
+A API implementa operações CRUD (Create, Read, Update, Delete), organização em camadas e boas práticas de desenvolvimento.
 
----
+______________________________________
 
-## 🚀 Tecnologias Utilizadas
+🚀 Tecnologias Utilizadas
 - Node.js  
 - Express  
 - Sequelize  
 - SQLite  
 
----
+______________________________________
 
-## 📂 Estrutura do Projeto
+📂 Estrutura do Projeto
 ```
 biblioteca-api/
 ├── index.js
@@ -30,9 +30,9 @@ biblioteca-api/
 └── package.json
 ```
 
----
+______________________________________
 
-## ⚙️ Como Executar o Projeto
+⚙️ Como Executar o Projeto
 
 1. Clone este repositório:
    ```bash
@@ -52,25 +52,26 @@ biblioteca-api/
 A API estará rodando em:  
 👉 **http://localhost:3000**
 
----
+______________________________________
 
-## 📌 Endpoints da API
+📌 Endpoints da API
 
-### 1. Listar todos os livros
+=> 1. Listar todos os livros
 ```http
 GET /livros
 ```
 
-### 2. Buscar livro por ID
+=> 2. Buscar livro por ID
 ```http
 GET /livros/:id
 ```
 
-### 3. Cadastrar um novo livro
+=> 3. Cadastrar um novo livro
 ```http
 POST /livros
 ```
-#### Exemplo de requisição:
+
+Exemplo de requisição:
 ```json
 {
   "titulo": "Dom Casmurro",
@@ -80,7 +81,7 @@ POST /livros
 }
 ```
 
-#### Exemplo de resposta:
+Exemplo de resposta:
 ```json
 {
   "id": 1,
@@ -91,17 +92,17 @@ POST /livros
 }
 ```
 
-### 4. Atualizar um livro
+=> 4. Atualizar um livro
 ```http
 PUT /livros/:id
 ```
 
-### 5. Remover um livro
+=> 5. Remover um livro
 ```http
 DELETE /livros/:id
 ```
 
----
+______________________________________
 
 ## ✅ Status Codes
 - **200** → OK  
@@ -110,7 +111,4 @@ DELETE /livros/:id
 - **404** → Not Found  
 - **400** → Bad Request  
 
----
-
-## 📅 Prazo
-Entrega até **02/10/2025** com o link do repositório no GitHub.
+______________________________________
